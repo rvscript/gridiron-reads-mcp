@@ -1,0 +1,10 @@
+{
+  "name": "gridiron-reads",
+  "version": "1.1.0",
+  "description": "Our model's NFL and NBA game projections, straight-up picks, player projections, schedules and final scores.",
+  "mcpServers": {
+    "gridiron-reads": {
+      "httpUrl": "https://api.gridironreads.com/mcp"
+    }
+  }
+}
