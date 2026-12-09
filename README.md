@@ -2,6 +2,8 @@
 
 # Gridiron Reads MCP server
 
+[![mcptry](https://mcptry.com/badge/com.gridironreads/gridiron-reads)](https://mcptry.com/servers/com.gridironreads/gridiron-reads)
+
 Our model's NFL and NBA game projections, straight-up picks, player projections, schedules and final scores, right in your AI assistant.
 
 Gridiron Reads publishes its own model's weekly NFL projections and daily NBA projections. Ask about this week's schedule, final scores, straight-up picks, game and player projections, QB scenarios, full matchup pages and our graded record.
