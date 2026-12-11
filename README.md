@@ -25,7 +25,7 @@ For paid tools with a key, send `Authorization: Bearer nfl_YOUR_KEY` (or `X-API-
 
 ## Setup
 
-**Claude (claude.ai and the Claude apps):** in your connector settings, add a custom connector with `https://api.gridironreads.com/mcp/connect` and sign in when asked.
+**Claude (claude.ai and the Claude apps):** find Gridiron Reads in the Claude connectors directory and choose Connect, or add a custom connector with `https://api.gridironreads.com/mcp/connect` and sign in when asked.
 
 **ChatGPT:** turn on developer mode in ChatGPT's connector settings and create a connector with `https://api.gridironreads.com/mcp/connect`.
 
