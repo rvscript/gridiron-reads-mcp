@@ -1,19 +1,9 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "gridiron-reads": {
       "type": "streamable-http",
-      "url": "https://api.gridironreads.com/mcp/connect",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://nrarvsyvqmvqhviiwzpu.supabase.co/auth/v1/oauth/authorize",
-            "tokenUrl": "https://nrarvsyvqmvqhviiwzpu.supabase.co/auth/v1/oauth/token",
-            "registrationUrl": "https://nrarvsyvqmvqhviiwzpu.supabase.co/auth/v1/oauth/clients/register",
-            "client": { "mode": "dcr" }
-          }
-        }
-      }
+      "url": "https://api.gridironreads.com/mcp/connect"
     }
   }
 }
