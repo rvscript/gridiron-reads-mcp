@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gridiron-reads",
+  "version": "1.1.1",
+  "description": "Our model's NFL and NBA game projections, straight-up picks, player projections, schedules and final scores.",
+  "author": {
+    "name": "RVScript LLC (Gridiron Reads)",
+    "email": "support@gridironreads.com",
+    "url": "https://gridironreads.com"
+  },
+  "homepage": "https://gridironreads.com/developers/mcp",
+  "repository": "https://github.com/rvscript/gridiron-reads-mcp",
+  "keywords": ["nfl", "nba", "football", "basketball", "projections", "schedules", "scores"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gridiron Reads",
+        "shortDescription": "NFL and NBA picks and scores",
+        "longDescription": "Gridiron Reads publishes its own model's weekly NFL projections and daily NBA projections. Ask about this week's schedule, final scores, straight-up picks, game and player projections, QB scenarios, full matchup pages, playoff pictures and our graded record. Every tool is read-only. For entertainment only; not betting advice. 18+. Not affiliated with or endorsed by the NFL, the NBA or any team.",
+        "developerName": "RVScript LLC",
+        "category": "Sports",
+        "capabilities": ["Read"],
+        "websiteURL": "https://gridironreads.com",
+        "supportURL": "https://gridironreads.com/support",
+        "privacyPolicyURL": "https://gridironreads.com/privacy",
+        "termsOfServiceURL": "https://gridironreads.com/terms",
+        "defaultPrompt": [
+          "Who does Gridiron Reads pick in this week's NFL games?",
+          "What's tonight's NBA slate?",
+          "Show the NFL playoff picture."
+        ],
+        "brandColor": "#1F6F43",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

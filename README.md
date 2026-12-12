@@ -103,3 +103,7 @@ For entertainment only; not betting advice. 18+. Not affiliated with or endorsed
 - Security: see [SECURITY.md](SECURITY.md)
 
 © RVScript LLC, doing business as Gridiron Reads. All rights reserved.
+
+## ChatGPT plugin package
+
+`openai-plugin/` holds the package OpenAI's plugin dashboard takes (`plugin.json`, `mcp.json`, `assets/`). Zip the folder's contents, not the folder, so `plugin.json` sits at the top of the ZIP.
