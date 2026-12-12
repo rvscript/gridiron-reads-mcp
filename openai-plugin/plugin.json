@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gridiron-reads",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Our model's NFL and NBA game projections, straight-up picks, player projections, schedules and final scores.",
   "author": {
     "name": "RVScript LLC (Gridiron Reads)",
@@ -26,7 +26,7 @@
         "shortDescription": "NFL and NBA picks and scores",
         "longDescription": "Gridiron Reads publishes its own model's weekly NFL projections and daily NBA projections. Ask about this week's schedule, final scores, straight-up picks, game and player projections, QB scenarios, full matchup pages, playoff pictures and our graded record. Every tool is read-only. For entertainment only; not betting advice. Not affiliated with or endorsed by the NFL, the NBA or any team.",
         "developerName": "RVScript LLC",
-        "category": "Other",
+        "category": "Entertainment",
         "capabilities": [
           "Read"
         ],
