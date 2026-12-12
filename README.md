@@ -107,3 +107,7 @@ For entertainment only; not betting advice. 18+. Not affiliated with or endorsed
 ## ChatGPT plugin package
 
 `openai-plugin/` holds the package OpenAI's plugin dashboard takes (`plugin.json`, `mcp.json`, `assets/`). Zip the folder's contents, not the folder, so `plugin.json` sits at the top of the ZIP.
+
+## Cursor plugin
+
+`.cursor-plugin/plugin.json` and `mcp.json` at the top of this repo make it a Cursor plugin, so plugin directories can read it straight from GitHub. It connects to `https://api.gridironreads.com/mcp` with no key, so the free tools work at once; add your key as shown under Setup for the paid tools.
