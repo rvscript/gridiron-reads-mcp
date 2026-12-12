@@ -1,0 +1,14 @@
+{
+  "name": "gridiron-reads",
+  "version": "1.1.7",
+  "description": "Our model's NFL and NBA game projections, straight-up picks, player projections, schedules and final scores, right in your AI assistant.",
+  "author": {
+    "name": "RVScript LLC (Gridiron Reads)",
+    "email": "support@gridironreads.com",
+    "url": "https://gridironreads.com"
+  },
+  "homepage": "https://gridironreads.com/developers/mcp",
+  "repository": "https://github.com/rvscript/gridiron-reads-mcp",
+  "keywords": ["nfl", "nba", "football", "basketball", "projections", "schedules", "scores"],
+  "logo": "icon.png"
+}

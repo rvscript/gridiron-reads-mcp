@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "gridiron-reads": {
+      "url": "https://api.gridironreads.com/mcp"
+    }
+  }
+}
